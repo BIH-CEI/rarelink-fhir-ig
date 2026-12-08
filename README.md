@@ -1,4 +1,4 @@
-# RareLink FHIR Implementation Guide
+# RareLink-CDM FHIR Implementation Guide
 
 The HL7 FHIR R4 Implementation Guide of the
 [RareLink-CDM](https://rarelink.readthedocs.io/en/latest/2_rarelink_framework/2_2_rarelink_cdm.html).
