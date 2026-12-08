@@ -4,3 +4,6 @@
 /temp/
 /template/
 .DS_Store
+/Requirements-fromNarrative.json
+/_*.sh
+/_*.bat
