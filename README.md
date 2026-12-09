@@ -4,7 +4,8 @@ The HL7 FHIR R4 Implementation Guide of the
 [RareLink-CDM](https://rarelink.readthedocs.io/en/latest/2_rarelink_framework/2_2_rarelink_cdm.html).
 It profiles the ontology-based rare disease common data model
 ([RD-CDM](https://rd-cdm.readthedocs.io)) on the International Patient Summary
-2.0.0 and Genomics Reporting 3.0.0 guides.
+2.0.0 and Genomics Reporting 3.0.0 guides.: 
+- https://bih-cei.github.io/rarelink-fhir-ig/
 
 This repository holds the guide's sources and the workflow that builds and
 publishes it. It was split out of
