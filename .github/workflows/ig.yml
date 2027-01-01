@@ -54,7 +54,7 @@ jobs:
         if: github.event_name == 'pull_request'
         run: jq -e '.errs == 0' output/qa.json > /dev/null
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         if: github.event_name != 'pull_request'
         with:
           path: output
